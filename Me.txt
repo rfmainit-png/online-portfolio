@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<head>
+	<title>About Me</title>
+</head>
+<body>
+	
+	<div class="card">
+		<h1>Welocme to my Website</h1>
+		<img src="download.jpg" alt="A photo of me" class="profile-pic">
+		
+		<p>Hi I'm<strong>Roiwegie F Mainit</strong></p>
+		<p/p>A 1st Year Computer Engineering Student
+		
+		<h2>My Semestral Schedule</h2>
+		<table border="1" id="schedule-table">
+			<tr>
+				<th>Time</th>
+				<th>Time</th>
+			</tr>
+			<tr>
+				<td>6:30PM - 8:30PM</th>
+				<td>OOP</th>
+			</tr>
+		</table>
+		<h3>Leave a Message</h3>
+		<form id="contact-form">
+			<input type="text" id="user-name" placeholder="Roiwegie F Mainit" required>
+			<button type="submit">Submit</button>
+		</form>
+		<p id="form-response"</p>
+		
+		<h4>Contact Me</h4>
+		
+	<p>
+	<a href="https://www.facebook.com/JamesReid.Careless/" target="_blank">
+		<img src="facebook.jpg" alt="Facebook" class="social-icon".
+	</a>
+	</p>
+	</div>
+	
+	<link  rel="stylesheet" href="style.css>
+	<script src="script.js"></script>
+
+</body>
+</html>	
